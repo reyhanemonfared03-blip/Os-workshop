@@ -1,16 +1,6 @@
-read -p "enter number" NUM
-if ! [[ "$NUM" = [0-9]+$ ]]; then echo "input no number"
-exit 1
+read -p "enter a number: " NUM 
+if (( NUM % 2 == 0 )); then 
+	echo "the number is even."
+else 
+	echo "the number is odd."
 fi
-if (( NUM % 2 == 0 )); then
-echo "$NUM NUMBER ZOOJ"
-else
-echo "$NUM number fard"
-fi
-eof
-chmod +x even_odd.sh
-
-
-
-
-ls
